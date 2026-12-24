@@ -3,7 +3,7 @@ const abt_me = {
   "name": "DuduleCode",
   "location": "Agen, France",
   "programming-languages": ["Python", "JavaScript", "HTML", "CSS", "JS", "VBScript", "Batch"],
-  "websites": [""],
+  "websites": [""]
 
   "socials": {
     "GitHub": "@dudulecode",
